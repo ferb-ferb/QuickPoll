@@ -18,7 +18,7 @@ app.get("/", (req, res) => {
 app.post("/api/messages", express.json(), (req, res) => {
   const text = req.body.text;
   console.log("Received message:", text);
-  res.json({ status: "ok", received: text });
+  res.json({ status: "ok", received: text + " from server"});
 });
 
 // Listen on the dynamic port
